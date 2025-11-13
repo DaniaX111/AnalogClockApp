@@ -294,3 +294,4 @@
 /Users/daniilsmaznov/Documents/ВУЗ/AnalogClockApp/obj/Debug/net9.0-maccatalyst/maccatalyst-arm64/AnalogClockApp.pdb
 /Users/daniilsmaznov/Documents/ВУЗ/AnalogClockApp/obj/Debug/net9.0-maccatalyst/maccatalyst-arm64/AnalogClockApp.genruntimeconfig.cache
 /Users/daniilsmaznov/Documents/ВУЗ/AnalogClockApp/obj/Debug/net9.0-maccatalyst/maccatalyst-arm64/ref/AnalogClockApp.dll
+/Users/daniilsmaznov/Documents/ВУЗ/AnalogClockApp/obj/Debug/net9.0-maccatalyst/maccatalyst-arm64/AnalogClockApp.sourcelink.json
