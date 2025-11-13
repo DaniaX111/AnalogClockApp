@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AnalogClockApp.MainPage"
+             xmlns:local="clr-namespace:AnalogClockApp"
+             BackgroundColor="White">
+
+    <Grid>
+        <!-- Отрисовка стрелочных часов -->
+        <GraphicsView x:Name="ClockView"
+                      HorizontalOptions="FillAndExpand"
+                      VerticalOptions="FillAndExpand"
+                      Margin="20"
+                      BackgroundColor="White"
+        />
+        
+        <!-- Подпись текущего времени под часами -->
+        <Label x:Name="TimeLabel"
+               HorizontalOptions="Center"
+               VerticalOptions="End"
+               FontSize="24"
+               FontAttributes="Bold"
+               TextColor="Black"
+               Margin="0,0,0,30" />
+    </Grid>
+</ContentPage>
