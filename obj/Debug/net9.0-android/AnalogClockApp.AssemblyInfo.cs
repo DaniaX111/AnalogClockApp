@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AnalogClockApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+86e6298dc8fe6a2f3a21ed9e66f7ab7e2dacd5f3")]
 [assembly: System.Reflection.AssemblyProductAttribute("AnalogClockApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AnalogClockApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
