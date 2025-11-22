@@ -15,7 +15,7 @@ public partial class MainPage : ContentPage
         ClockView.Drawable = _drawable;
 
         // таймер на обновление стрелок и текста
-        Dispatcher.StartTimer(TimeSpan.FromSeconds(1), () =>
+        Dispatcher.StartTimer(TimeSpan.FromSeconds(0.1), () =>
         {
             var now = DateTime.Now;
             _drawable.Time = now;
